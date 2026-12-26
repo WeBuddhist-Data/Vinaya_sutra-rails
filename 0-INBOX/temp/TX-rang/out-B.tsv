@@ -1,0 +1,92 @@
+S1695	A	L1993	དེ་ནི་འདུ་ཤེས་གཙོ་བོར་བྱ་བ་ལ།	H	quoted and glossed
+S1711	A	L2011	དུས་གང་གི་ཚེ་ཞེ་ན། དེའི་ཕྱིར་ཧ་ཅང	H	question leading to quotation
+S1718	A	L2013	དེ་ལྟར་ཉེ་བར་གཞག་པ་ནི་དེ་དག་མེད་པ	H	quoted
+S1730	P	-	-	H	closing title, not in commentary
+S1731	N	-	-	M	fascicle marker, opens what follows
+S1736	A	L2021	གང་དུ་སྔ་བ་ལེན་པའི་སྤང་བའི	H	quoted as len na'o
+S1738	A	L2021	ཅི་ཞིག་གི་ཕྱིར་ལེན་ན་ཞེ་ན།	M	question answered by gos so; answer word absent in commentary
+S1799	A	L2100	གཞན་བསྐུལ་བ་ལ་གནས་ཀྱི་ཁས་བླངས་པ་ལའོ།	M	prompting, standing, not promised discussed from here
+S1806	A	L2110	བསྐུར་བའི་སྤང་བ་རྣམས་སོ།། །།	H	commentary's closing title
+S1817	P	-	-	H	closing title, not in commentary
+S1828	A	L2136	ཆ་གཉིས་བསྲེ་བའི་སྤང་བའོ། །	H	title quoted
+S1851	A	L2166	ཞྭ་དང་ལྷམ་སྒྲོ་གུ་ཅན་དང་སྟོད་ཀོར	H	first item of list, line start
+S1858	A	L2166	ཆུ་དང་། ལྕགས་དང་།རི་བོང་དང་།	H	list item
+S1859	A	L2166	ལྕགས་དང་།རི་བོང་དང་། ལུག་དང་།	H	list item
+S1861	A	L2166	ལུག་དང་། གླང་དང་། ཉི་ཟེར་གྱི	H	list item
+S1862	A	L2166	གླང་དང་། ཉི་ཟེར་གྱི་རྡུལ་དང་།	H	list item
+S1865	A	L2166	ཤིག་དང་། ནས་དང་། སོར་རྣམས་ནི	H	list item
+S1899	A	L2200	དེ་བྱད་པ་ལ་དབུལ་བའི་ཕྱིར་ཀཱར་ཥཱ	H	quoted
+S1909	P	-	-	H	list with no shad, completes PREV's list
+S1910	P	-	-	H	list with no shad
+S1917	P	-	-	H	list with no shad
+S1920	P	-	-	H	list with no shad
+S1921	P	-	-	H	list with no shad
+S1935	A	L2234	དེའི་ཕྱིར་སྐྱེད་ཕྱིན་ནའོ་ཞེས་བྱ་བ	H	quoted after question
+S1942	P	-	-	H	list with no shad
+S1985	A	L2284	དེ་ལས་གྲུ་པ་ན་དངོས་གཞིའོ་ཞེས	H	quoted
+S2011	A	L2304	དེ་གཉིས་ཀས་ཀུན་དུ་སྤྱད་པར་བྱའོ	H	quoted
+S2015	P	-	-	M	not taken up in commentary
+S2050	A	L2356	དབྱར་གནས་པའི་ཟླ་བ་ཕྱེད་ཀྱི་མཐར་དེ	M	paraphrase, expanded in L2358
+S2065	A	L2382	དེ་ནི་མི་བསྐོ་བར་མི་བྱའོ་ཞེས	H	quoted
+S2109	A	L2436	ཞག་བདུན་པའི་སྤང་བའོ། །	H	same rule's title under another name
+S2120	A	L2450	ཚིག་ཇི་ལྟ་བུས་ཤེ་ན། དེའི་ཕྱིར་འཇམ་པས	H	quoted after question
+S2124	A	L2454	སྐྱོན་ནས་སྨྲ་བའོ།། །། ^2-818	H	closing title
+S2138	A	L2470	སྐྱོ་སྔོགས་བྱེད་པའོ།། །།	H	closing title
+S2147	A	L2480	སྟོན་པའོ།། །། ^2-831	H	closing title
+S2153	A	L2492	དགེ་སློང་དང་དགེ་སློང་མ་སྡིག་ཅན་དག་ཁྱིམ་དུ	H	commentary line is this sutra; same spot as NEXT
+S2162	A	L2496	ཤེས་གཙོ་བོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2180	N	-	-	L	really at L2522 mdo sde las; NEXT S2181 is misplaced at L2520
+S2189	A	L2528	ཤེས་གཙོ་བོའོ་ཞེས་བྱ་བ་ནི	H	quoted
+S2196	A	L2534	ཁུ་ཚན་ལ་སོགས་པས་ཀྱང་ངོ་ཞེས་བྱ་བ་ལ།	H	quoted
+S2231	P	-	-	M	closing title of seed rule, absent in commentary
+S2232	N	-	-	L	agents of next rule, not in commentary
+S2233	N	-	-	L	agents of next rule, not in commentary
+S2234	N	-	-	L	agents of next rule, not in commentary
+S2239	A	L2600	འཕྱ་བའོ། །གླེང་བར་གཏོགས་པའི	H	closing title
+S2271	A	L2632	ཕན་ཕུན་ནི་རྣམ་པ་གསུམ་སྟེ།	H	quoted
+S2300	A	L2656	དེ་ནི་ཁྱིམ་པ་དང་དགེ་ཚུལ་དག་གིའོ	H	quoted
+S2309	A	L2660	རང་གི་ལས་བྱའོ་ཞེས་བྱ་བ་ནི	H	quoted
+S2321	A	L2668	ཅི་འགྲེང་སྟེ་བལྟ་བར་བྱ་བ་འམ	H	question leading to quotation
+S2343	A	L2680	དེ་ནི་མགོའམ་མཇུག་བཟློག་པར་བྱས་པ	H	quoted
+S2372	A	L2704	ཤེས་གཙོ་བོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2383	A	L2721	ཅི་ཞིག་ཅི་ཡང་རུང་བ་ཉིད་ཀྱིས་དེ་གཉིས་ལ	H	question leading to quotation
+S2395	A	L2731	གང་ལ་དེ་བྱེད་པ་པོ་ཉིད་ཡིན་ཞེ་ན།	H	question leading to quotation
+S2422	A	L2757	ཤེས་གཙོ་བོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2432	A	L2765	ཤེས་གཙོ་བོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2440	A	L2769	ལམ་བརྒྱགས་བསྐུར་བར་བྱའོ། །	H	quoted
+S2452	A	L2775	འདིར་ཇི་སྲིད་དུ་འདས་ན་ཞེ་ན	H	question leading to quotation
+S2454	A	L2775	དགེ་སློང་མ་དང་ལམ་དུ་ལྷན་ཅིག་འགྲོ་བའི	H	closing title
+S2461	N	-	-	M	fascicle marker, opens what follows
+S2471	A	L2787	ཤེས་གཙོ་བོའོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2479	A	L2797	རྗེས་སུ་བསྒྲུབ་པ་ལ་འདི་བྱེད་པ་པོ་ཉིད	M	question whose answer is zos na'o, word absent
+S2491	A	L2813	ཅི་ཞིག་ལ་མགྲོན་དུ་བོས་པ་ལ་ཡིན་ཞེ་ན།	H	question leading to quotation
+S2495	A	L2819	རྙེད་པ་གང་ལ་གང་གི་བྱེད་པ་པོ་ཡིན་ཞེ་ན།	H	paraphrased quotation
+S2530	A	L2853	ཅི་འདི་ཐམས་ཅད་ལ་ཡིན་ནམ་ཞེ་ན།	H	question leading to quotation
+S2532	A	L2857	གང་དུ་འདིའི་འོག་ཏུ་འདི་དང་འབྲེལ་པའི	H	question leading to quotation
+S2533	A	L2857	ཅི་ཟོས་སོ་ཅོག་ཐམས་ཅད་ལའམ་ཞེ་ན།	H	question leading to quotation
+S2544	A	L2865	འདི་གང་ལས་ཤེས་པ་ཡིན་ཞེ་ན།	H	question leading to quotation
+S2560	A	L2881	ཅི་ཆོག་པར་མ་བྱས་པ་ལ་ཡིན་ནམ་ཞེ་ན།	H	question leading to quotation
+S2567	A	L2885	ཤེས་གཙོ་བོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2575	A	L2891	ཤེས་གཙོ་བོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2577	A	L2893	ཅི་གཅིག་པུ་ཞིག་ཟན་ལྷན་ཅིག་མ་ཡིན་པ	H	question leading to quotation
+S2584	A	L2901	དེའི་ཟས་ལས་གཞན་པ་ཞེས་བྱ་བ་ནི	M	zos pa la taken up in this gloss
+S2632	A	L2971	གང་གིས་བཀྲུ་ཞེ་ན། དེའི་ཕྱིར་ལྕི་སྐམ	H	question leading to quotation
+S2661	A	L3007	གང་བ་ལ་ཡང་ངོ་ཞེས་བྱ་བ་ནི	M	commentary reads gang ba la; root reads de gang la
+S2679	A	L3021	དེ་དག་སུའི་བཟའ་བར་བྱ་བ་ཉིད་ཡིན་ཞེ་ན།	H	question leading to quotation
+S2715	A	L3055	ཤེས་གཙོ་བོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2735	A	L3075	གང་ལ་རང་འཇུག་པ་དང་གཞན་འཇུག་དུ	H	sentence quoting shes gtso bo
+S2743	A	L3081	སླར་སྤྱོད་པ་གང་ཡིན་ཞེ་ན།	H	question leading to quotation
+S2751	P	-	-	H	list with no shad
+S2756	P	-	-	H	list with no shad
+S2757	P	-	-	H	list with no shad
+S2763	A	L3093	དཔྱང་ཚགས་བཅབ་པར་བྱའོ་ཞེས་བྱ་བ་ལ།	H	quoted
+S2766	A	L3095	གཅལ་ཅི་ཞིག་གཞུག་པར་བྱ་ཞེ་ན།	H	question leading to quotation
+S2771	P	-	-	M	not taken up; follows the hole discussion
+S2779	A	L3101	དེ་ཅི་ལས་བྱས་པ་ཞེ་ན།དེའི་ཕྱིར	H	question leading to quotation
+S2823	A	L3137	ཡང་ན་ཕྱོགས་བསིལ་བར་རོ་ཞེས་བྱ་བ་ནི	H	quoted
+S2843	A	L3155	དེའི་ཆེད་དུ་ཆུ་ཁང་བྱའོ། །	H	quoted
+S2850	P	-	-	H	no shad after sgo glegs dang
+S2856	A	L3159	དེ་ནི་འདིར་དྲི་མ་མེད་པར་བྱ་བ་བསྒྲུབ་པ	H	gloss introducing quotation
+S2866	P	-	-	M	closing title, absent in commentary
+S2867	A	L3167	ཤེས་གཙོ་བོ་ཞེས་བྱ་བ་ནི་འདུ་ཤེས	H	quoted
+S2869	P	-	-	M	taken up right after S2868's true quotation; S2868 is matched one sentence late

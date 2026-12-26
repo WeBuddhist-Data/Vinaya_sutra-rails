@@ -1,0 +1,98 @@
+S0001	N	-	-	H	title; no PREV, goes with first title line
+S0002	N	-	-	H	opening mark; no PREV
+S0006	P	-	-	H	completes the Tibetan title
+S0007	N	-	-	M	bam po 1 heading, opens the homage
+S0032	A	L82	དེ་ནས་རང་གི་དེ་ལ་མཁན་པོས་བསྐོན་པར་བྱའོ།	H	paraphrase (bskon)
+S0216	A	L343	མིག་ཆུང་མིག་ནི་ཧ་ཅང་སེར། །	H	own verse line
+S0217	A	L344	ཤེལ་མིག་མིག་ནི་ཆུ་བུར་འདྲ། །	H	own verse line
+S0228	A	L358	བ་གླང་སོ་འདྲ་སྤྲེའུ་སོ་འདྲ། །	H	own verse line
+S0295	A	L433	དེ་ནི་དཔེ་ཡིན་ནོ་ཞེས་བྱ་བ་ནི་བྲུད་པའོ།	H	quoted in pieces
+S0296	A	L435	ཉ་ཕྱིས་ནི་མེས་སྦྱང་ངོ་ཞེས་བྱ་བ་ནི་	H	variant nya phyis
+S0309	A	L443	མེ་མི་འཆི་བའི་ཕྱིར་སྦ་བར་བྱའོ་ཞེས་བྱ་བ་	H	variant wording
+S0405	A	L506	གར་བབ་བབ་ཏུ་མི་གཞག་གོ་ཞེས་བྱ་བ་ནི་	H
+S0413	P	-	-	M	glossed inside S0412 sentence (de lta bu'i kha gab)
+S0417	P	-	-	M	only skon bu gloss in PREV sentence
+S0418	N	-	-	M	lag pas glossed inside NEXT passage
+S0430	N	-	-	M	'dir lhan pa ni opens the sentence of NEXT
+S0436	A	L516	ལྕགས་ཀྱི་འམ་རྡོའིའོ། །ལྷན་པ་བཟང་ངོ་	H
+S0450	P	-	-	M	not taken up; keeping the tool of S0449
+S0456	A	L532	འདིའི་རྗེས་སུ་ཅི་བྱ་ཞེ་ན། དེའི་ཕྱིར་ལྕི་བ་	H
+S0493	A	L564	དེ་དང་ན་ནི་དེ་ཉིད་ཀྱིས་སོ་ཞེས་བྱ་བ་ནི་	H	variant wording
+S0501	A	L566	གཏམ་དྲི་བར་མི་བྱེད་པ་དང་། གདམས་ངག་	H	first of five penalties
+S0505	A	L566	གནས་དགག་པར་བྱའོ། ། ^1-255	H
+S0530	A	L582	དེའི་ཞེས་བྱ་བ་ནི་ལྕེ་བཞར་དོན་ལའོ།	M	gloss of de'i leads to khab kyi rdzas
+S0541	A	L588	སོ་ཤིང་དོར་བ་དེ་མ་ཐག་ཏུ་བྱ་བ་གང་གིས་	M	paraphrase
+S0574	A	L602	དེ་ནི་གཞན་གྱིས་མི་ཕུལ་ལོ་ཞེས་བྱ་བ་ལ།	H	variant gzhan gyis
+S0612	A	L630	ནད་གཡོག་དེས་དེ་འཆི་བར་དོགས་ན་	H	paraphrase
+S0618	A	L634	དེ་རྣམས་ཀྱིས་དེ་ཡང་ངོ་ཞེས་བྱ་བ་ནི་	H
+S0660	A	L666	རྗེས་སུ་འགྲོ་བ་བསླབས་པས་མི་བྱའོ་ཞེས་	H
+S0671	A	L670	གལ་ཏེ་དེ་ལྟ་ཡིན་ན་ཞེས་བྱ་བ་ནི་	H
+S0700	A	L736	བཀོལ་བ་དྲུག་གོ་ཞེས་བྱ་བ་ནི་སྔོན་རབ་ཏུ་	H
+S0747	P	-	-	H	list with no shad after PREV
+S0748	P	-	-	H	list with no shad after PREV
+S0751	P	-	-	H	list with no shad after PREV
+S0765	P	-	-	M	completes rkang lag gcig pa
+S0781	A	L790	རྐུན་པོས་ནི་ཕུང་ཀྲོལ་པའོ་ཞེས་བྱ་བ་ནི་	H
+S0809	A	L851	སོ་སོར་བཤགས་པར་བྱ་བའི་མཐའ་ཅན་གྱི་	M	bam po 2 heading, start of its first passage
+S0820	P	-	-	H	list with no shad after PREV
+S0828	A	L865	བསྲུངས་པ་དེ་ཇི་ལྟ་བུ་ཞིག་ཅེ་ན།	H
+S0904	A	L935	བ་གླང་གི་ནང་དུ་ཡང་ཤེས་བཞིན་དུ་འགྲོ་བར་	H
+S0910	P	-	-	M	vinita colophon, not in commentary
+S0912	A	L941	གང་བྱས་ན་མ་བྱིན་པར་ལེན་པའི་ཕམ་པར་འགྱུར་	H
+S1016	A	L1151	ཕྲན་ཚེགས་ཀྱི་སྐབས་སོ།། །།	H	section colophon
+S1074	A	L1269	ཕམ་པར་འགྱུར་བ་གཉིས་པའི་ཞུ་བའི་སྐབས་སོ།	H	section colophon
+S1120	A	L1337	ཕམ་པ་གཉིས་པའི་འདུལ་བྱེད་ཀྱི་སྐབས་སོ།	H	section colophon
+S1121	A	L1337	ཕམ་པ་གཉིས་པའི་འདུལ་བྱེད་ཀྱི་སྐབས་སོ།	M	no own line; with S1120
+S1170	A	L1389	ཕམ་པར་འགྱུར་བ་གསུམ་པའི་རྣམ་པར་འབྱེད་པའོ།	H	section colophon
+S1179	A	L1401	སེམས་གྱུར་པ་མེད་པར་ལེགས་པར་བྱས་ནས་	H	variant wording
+S1182	A	L1403	ཕམ་པར་གྱུར་པ་གསུམ་པའི་ཞུ་བའི་སྐབས་སོ།	H	section colophon
+S1193	A	L1413	དེར་འགྱུར་བས་ལེགས་པར་སོ་སོར་བརྟག་པར་	H
+S1199	A	L1415	ཕམ་པ་གསུམ་པ་འདུལ་བྱེད་ཀྱི་སྐབས་སོ།	H	section colophon
+S1200	A	L1415	ཕམ་པ་གསུམ་པ་འདུལ་བྱེད་ཀྱི་སྐབས་སོ།	M	no own line; with S1199
+S1204	A	L1419	འགྲོའོ། །བདག་གི་དྲུང་དུ་འོང་ངོ་།	H
+S1223	A	L1435	ཕམ་པར་འགྱུར་བ་བཞི་པ་རྣམ་པར་འབྱེད་པའི་	H	section colophon
+S1229	A	L1449	ཕམ་པ་བཞི་པ་ལས་ཉེ་བ་འཁོར་གྱི་ཞུས་པའོ།	H	section colophon
+S1241	A	L1455	ཕམ་པར་འགྱུར་བ་བཞི་པ་འདུལ་བྱེད་ཀྱི་སྐབས་	H	this colophon is the vinita one, shared with NEXT
+S1265	P	-	-	L	not taken up
+S1266	P	-	-	L	not taken up here
+S1267	P	-	-	L	not taken up
+S1268	P	-	-	L	not taken up
+S1269	P	-	-	L	not taken up
+S1274	A	L1493	དགེ་འདུན་གྱི་ལྷག་མ་དང་པོའི་རྣམ་པར་འབྱེད་པའོ།	H	section colophon
+S1282	A	L1503	དགེ་འདུན་གྱི་ལྷག་མ་དང་པོ་ཞུ་བའི་སྐབས་སོ།	H	section colophon
+S1285	A	L1505	མགོ་དང་། རྣ་བ་དང་། སྣ་དག་དང་།	H	list item after shad
+S1290	A	L1505	རྒྱབ་དང་། བྲང་དང་། གཉེར་མ་དག་དང་།	H	list item after shad
+S1291	A	L1505	བྲང་དང་། གཉེར་མ་དག་དང་།	H	list item after shad
+S1299	A	L1505	བརླ་དང་རྐང་པ་དང་སྒྱིད་པ་དག་དང་	H	list item after shad
+S1301	P	-	-	H	no shad after PREV
+S1304	P	-	-	H	no shad after PREV
+S1307	P	-	-	H	no shad after PREV
+S1308	P	-	-	H	no shad after PREV
+S1319	P	-	-	H	quoted in PREV's phrase without shad
+S1320	A	L1509	རྨ་འཆར་ནའོ་ཞེས་བྱ་བ་ནི་	H	variant 'char
+S1322	A	L1511	དེར་མཐེ་བོ་འཇོག་པའོ་ཞེས་བྱ་བ་ལ་	H	variant 'jog
+S1324	A	L1513	འཁྱུད་པ་ནི་དོན་དུའམ་མི་ཚངས་པར་	M	gnas nas gnas glossed in this sentence
+S1333	A	L1517	དགེ་འདུན་གྱི་ལྷག་མ་དང་པོའི་འདུལ་བྱེད་རྣམས་སོ།	H	section colophon
+S1382	A	L1569	དགེ་འདུན་གྱི་ལྷག་པ་གཉིས་པའི་རྣམ་པར་	H	section colophon
+S1386	N	-	-	H	ma dang bu mo dang sring mo is one phrase with NEXT
+S1387	N	-	-	H	same phrase as NEXT
+S1391	N	-	-	H	no shad before NEXT
+S1392	N	-	-	H	no shad before NEXT
+S1402	A	L1583	དགེ་འདུན་ལྷག་མ་གཉིས་པའི་འདུལ་བྱེད་ཀྱི་	H	section colophon
+S1404	A	L1585	གང་ཞིག་སྨྲས་ན་དགེ་འདུན་ལྷག་མར་འགྱུར་	H
+S1417	A	L1605	དགེ་འདུན་ལྷག་མ་གསུམ་པའི་རྣམ་པར་འབྱེད་པའོ།	H	section colophon
+S1425	A	L1607	དགེ་འདུན་ལྷག་མ་གསུམ་པའི་ཞུ་བའི་སྐབས་སོ།	H	section colophon
+S1442	P	-	-	M	closing title, no own line; after S1441
+S1447	A	L1623	གཉིས་ཀ་དང་ནི་དེའི་འོ་ཞེས་བྱ་བ་ནི་	H
+S1456	A	L1645	གཉིས་ལ་སོགས་པ་རྣམས་ནི་དགེ་འདུན་ནས་	M	lead-in sentence to the quotation
+S1477	A	L1697	རྙེད་མོད་ཅེས་བྱ་བ་ཡང་ངོ་ཞེས་བྱ་བ་ལ།	H
+S1484	P	-	-	M	closing title, no own line; after S1483
+S1525	P	-	-	L	no clear mention
+S1529	P	-	-	H	closing title, no own line
+S1532	A	L1775	བརྫུན་དུ་སྨྲ་བའོ་ཞེས་བྱ་བ་ནི་	H
+S1546	A	L1803	གཞི་མེད་པའི་དང་བག་ཙམ་གྱི་ཞུ་བའོ།	H	section colophon
+S1599	A	L1883	དེར་དུས་མ་འབྱོར་ན་ཡོད་པར་གྱུར་པ་ལ་	H	paraphrase
+S1602	A	L1885	ཆར་འབབ་ན་མི་གཞག་གོ།	H
+S1649	P	-	-	M	closing title, no own line
+S1686	A	L1987	སྟན་འཇམ་པོ་དང་དྲེའུ་རྔོག་ལ་སོགས་པའི་	H	variant 'jam po
+S1689	P	-	-	M	closing title, no own line

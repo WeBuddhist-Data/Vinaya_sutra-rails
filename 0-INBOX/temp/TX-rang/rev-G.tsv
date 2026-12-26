@@ -1,0 +1,9 @@
+S4052	L4673	མི་འཐོམ་པར་བྱ་བའི་ཕྱིར་ཕྲེང་ཐག་དེ་དག	H	current match cuts after the internal shad inside the lemma; lemma starts at this sentence
+S4230	L4837	བརྩོན་འགྲུས་གློད་པར་མི་བྱའོ། ། ^4-104	M	current match is inside the Ksudraka quotation explaining the previous sutra; the sutra itself is the closing sentence of the line
+S4605	L5143	དེའི་ཕྱིར་གནས་པར་ཁས་མ་བླངས་པ་དང་།	M	current match starts mid-enumeration after internal shads; lemma starts here
+S4717	L5283	གཏན་པ་བཏིང་བ་སྣམ་སྦྱར་མེད་པར་གྲོང་དུ་	H	matched on the tail of L5281; the lemma is at the start of L5283
+S5424	L5821	སྟག་གི་གོད་མའི་ཤ་མི་བཟའོ་ཞེས་བྱ་བ་ནི	H	current match is the closing quotation of the explanation; lemma is earlier in the line
+S6028	L6535	དགེ་སློང་ལ་སོགས་པ་ལྔ་པོ་དག་ལ་བརྙས་ཐབས་	H	match starts in the previous sentence (end of S6027 lemma)
+S6034	L6543	དེའི་རྣམ་པར་གཞག་པས་སོ་ཞེས་བྱ་བ་སྨོས་ཏེ	H	current match is in the gloss; lemma is here
+S6146	L6655	དེའི་གཙུག་ལག་ཁང་ཐ་མར་འོས་པ་ཉིད་ཡིན་ནོ	H	matched on the tail of L6653; lemma is at the start of L6655
+S6288	L6821	རྒྱུ་དང་པོ་ལས་བྱུང་བ་ནི་རྒྱུ་དག་ཅིག་ཏུ་	M	current match is in the gloss after the shad following the lemma

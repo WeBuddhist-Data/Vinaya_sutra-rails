@@ -1,0 +1,98 @@
+S4675	A	L5213	འཇུག་པ་ཇི་ལྟར་འགྲུབ་པར་འགྱུར་ཞེ་ན།	H	question leading to རང་འཇུག་པ་དང་འབྲལ་བ་ནི
+S4689	A	L5237	མོད་ལའོ་ཞེས་བྱ་བ་ནི་ལོ་གཉིས་པ་	H	lemma མོད་ལའོ
+S4720	N	-	-	M	bam po 7 heading; opens the next chapter
+S4733	A	L5307	གནས་མལ་མི་གཙང་བས་གོས་པར་གྱུར་ན་	H	direct quote
+S4749	A	L5323	འདིར་གཞུང་ནི།དགེ་སློང་བྲམ་ཟེའི་བུ་མོས་ཞུས་པ་ལས།	M	block on སྦོམ་པོ starts here; lemma དེ་ལ་སྦོམ་པོའོ is later in the line
+S4750	A	L5325	གཞན་བསྟེན་པ་ནི་དེའི་འོ་ཞེས་བྱ་བ་ནི་	H	direct quote
+S4811	A	L5401	གཞན་ཡང་བརྗོད་པར་བྱ་སྟེ། མཐར་གྱིས་ནི་	H	lemma མཐར་གྱིས་ནི་དང་པོའི
+S4860	A	L5453	དེའི་དོན་དུ་གཏན་པ་བྱའོ། །	H	variant གཏན་པ་བྱའོ
+S4879	A	L5465	དེའི་ཁབ་རལ་སྤུ་གུའམ་ཆང་པ་ལྟ་བུ་	H	direct quote
+S4885	A	L5469	སྒྲོག་གུ་ཡང་ཞེས་བྱ་བ་ནི་	H	lemma
+S4949	A	L5495	དེ་ལ་འདུག་པའམ་ཉལ་བར་མི་བྱའོ་ཞེས་	H	lemma
+S4965	A	L5505	འདིའི་དེ་ལ་སའི་སྙིང་པོ་བཟང་ངོ་ཞེས་	H	lemma
+S4977	A	L5511	དེར་ཁ་རན་སྦུ་གུ་ཅན་དུ་བྱའོ་ཞེས་བྱ་བ་ལ།	H	lemma
+S5011	A	L5527	ཕྱག་བྱའོ། །སྤྱོད་པ་བདེའམ་འདྲིའོ།	H	direct quote
+S5012	A	L5527	སྤྱོད་པ་བདེའམ་འདྲིའོ། །	H	direct quote
+S5032	A	L5539	ཇི་ལྟར་ཤིང་བུལ་གཡོགས་པར་བྱ་ཞེ་ན།	H	question leading to བཅིངས་པས་སོ
+S5037	A	L5541	སྒོ་བསེགས་ཁར་འདོད་དོ་ཞེས་བྱ་བ་ནི།	H	lemma
+S5048	A	L5551	ཡང་དང་ཡང་འབུལ་དུ་རུང་བའོ་ཞེས་བྱ་བ་	H	lemma
+S5080	A	L5567	རིན་ཐང་ཇི་ཙམ་དུ་གདབ་པར་བྱ་ཞེ་ན།	H	question leading to རན་པར་རོ
+S5103	A	L5579	ཇི་ལྟར་བགོ་བར་བྱ་ཞེ་ན།	H	glossed as རིན་དུ་བཙོངས་ཏེ་བགོ་བ
+S5127	A	L5595	སེང་བདག་བདག་གིར་བྱའོ་ཞེས་བྱ་བ་ནི་	H	lemma; commentary reads བྱའོ, root མི་བྱའོ
+S5128	A	L5595	དེའི་རྣམ་པ་བཞིའོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S5154	A	L5611	ཤིན་ཉམས་སོ་ཞེས་བྱ་བ་ནི་གང་གི་	H	lemma
+S5160	A	L5613	མ་བྱིན་པར་ནི་བླང་ངོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S5193	A	L5655	འཁོར་ལ་བལྟས་ཏེ་མང་ལ་ཟས་སུ་ཉུང་བ་	H	direct quote
+S5278	P	-	-	M	drink list; པ་རུ་ཤ་ཀ not quoted (commentary's རྩུབ་འགྱུར in NEXT may render it)
+S5287	A	L5729	ཤིན་ཏུ་སླ་བའོ་ཞེས་བྱ་བ་ནི་	M	root reads བསླབ (= སླ་བ); gloss on དངས་མ just before
+S5315	A	L5757	དེ་ཉིད་བསྟན་པའི་ཕྱིར་སྤྱིལ་བའོ། །	M	སྤྱིལ་བའོ taken as variant of སྤྱི་པའོ
+S5334	A	L5763	དེའོ་ཞེས་བྱ་བ་ནི་དུག་ལ་སྨན་པའོ།	H	lemma
+S5387	A	L5803	ཐམས་ཅད་ཀྱིས་སྤྱད་པར་བྱའོ། །	H	variant སྤྱད for བཅང
+S5392	A	L5807	ལོངས་སྤྱད་པ་ཕྱིས་སོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S5406	A	L5815	ལྕགས་ལས་བྱས་པའོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S5413	A	L5815	དེ་ནི་སྣར་ལྡུགས་པ་སྤྱད་ཀྱིས་འགྲུབ་པོ་	H	direct quote
+S5504	N	-	-	M	bam po 8 heading; opens the next chapter
+S5518	A	L5889	ཇི་སྙད་དགོས་པར་འཇུག་པར་བྱའོ།	H	direct quote
+S5529	A	L5899	སྐྱེད་པར་ཡང་རུང་ངོ་ཞེས་བྱ་བ་ལ།	H	lemma སྐྱེད = རྐེད
+S5534	A	L5901	དེའི་རིན་གདབ་པར་མི་བྱའོ་ཞེས་བྱ་བ་ནི།	H	lemma
+S5549	A	L5913	ཇི་ལྟར་ཞེ་ན་དེའི་ཕྱིར་མཚན་མར་བྱས་པས་སོ།	H	question and quote
+S5572	A	L5923	མི་འཕྲོགས་པ་དང་འཚོ་བ་ཙམ་དང་།	H	direct quote
+S5630	P	-	-	H	ninth item of the list; not quoted, completes PREV
+S5646	A	L5977	ཇི་ལྟར་ངེས་པར་ཤེས་པར་བྱ་ཞེ་ན།	H	question and quote
+S5658	A	L5983	དེ་དང་དེའི་སྒྲ་གནས་བརྟན་གྱི་མདུན་དུ་	H	direct quote
+S5710	A	L6011	ས་སྨད་པར་བསྲུང་བར་བྱའོ། །	H	direct quote
+S5772	A	L6065	གང་གིས་འཁྲུལ་པ་དང་བཅས་པ་ཡིན་ཞེ་ན།	H	question leading to བསྡམས་པར་བྱས་པས
+S5800	A	L6123	གཞན་ལ་ནི་མི་བྱའོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S5845	A	L6271	དེ་ལ་བཟུང་སྟེ་ཞེས་བྱ་བ་ནི་ལག་པས་	H	lemma
+S5880	A	L6323	རྒྱལ་བ་ནི་མི་མཐུན་པ་ཉིད་བྱེད་པ་	H	lemma
+S5886	A	L6333	ཡོངས་སུ་གནས་པས་ནི་ཉེ་བར་གནས་པ་ལས་གཞན་པའོ་	H	lemma
+S5932	A	L6383	རྒྱུན་ལས་ཕྱིར་བཟློག་པར་བཟོད་པར་གསོལ་བའོ་	H	direct quote; NEXT S5933 looks wrongly placed
+S5962	A	L6437	ཡིད་ཀྱིས་དེ་ལས་ནི་བསྡམ་པར་བྱས་ན་	H	lemma
+S5989	A	L6487	མནོས་ཏེའོ་ཞེས་སྨོས་ཏེ་དགེ་འདུན་གྱི་	H	passage on དེ་གཉིས་ཇི་ལྟར་སྦྱིན
+S5996	A	L6489	ཕྱིར་བཅོས་པའི་གཞིའོ།། །།	H	direct quote
+S6012	A	L6513	དགེ་འདུན་གྱི་དེ་ཕྱིར་བཅོས་སོ་ཞེས་	H	lemma
+S6210	A	L6725	ཇི་ལྟར་ཕུར་པ་དང་བཅས་པ་ཞེས་བྱ་ཞེ་ན།	H	question and quote
+S6255	A	L6777	ལས་བྱེད་པའི་གཞིའོ།། །།	H	section colophon; བྱེད = བྱེ
+S6263	A	L6791	དེ་ནི་མི་བྱའོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S6271	A	L6801	གང་ཞིག་འདིར་ཆོས་སྨྲ་བ་རྣམས་ཉུང་ལ་	H	question leading to གལ་ཏེ་གཉིས་ཀའི
+S6281	N	-	-	M	bam po 9 heading; opens the next chapter
+S6305	P	-	-	M	glossed as སྙམ་པའོ inside PREV's explanation, no shad before it
+S6308	A	L6843	མཁས་པ་ཞེས་བྱ་བ་ནི་རྨོངས་པ་མེད་	H	lemma
+S6317	A	L6853	དེ་ནི་དེའི་འོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S6331	P	-	-	H	not taken up; list of prohibitions with PREV
+S6343	A	L6869	གང་གིས་འདི་ལ་བརྟེན་པར་བྱ་ཞེ་ན།	H	question and quote
+S6370	A	L6887	སྨྱོས་པས་བྱ་བ་ནི་སྨྱོས་པའི་གནས་སྐབས་	H	also quoted together with PREV on L6885, without shad
+S6449	A	L7009	ཉེས་པ་མེད་པ་དེའི་དོན་ཁོ་ནར་དེར་སོང་བ་	M	gloss of the sutra begins here
+S6479	A	L7025	འགྲེང་བ་དང་འགྲེང་བའི་འོ་ཞེས་	H	lemma
+S6493	A	L7031	སྣམ་སྦྱར་ཞེས་བྱ་བ་ནི་འདི་ལ་	M	passage between དབྱར་རས and གོས་དག; གདིང་བ་པོ on L7033
+S6497	A	L7035	སྡེར་སྤྱད་འདྲིམ་མོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S6530	A	L7055	རྒན་པོ་ལ་ནི་ཕྱག་བྱའོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S6539	A	L7061	ཉེན་ཀོར་དང་ངོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S6623	A	L7101	རྣམ་པ་བཞིའོ་ཞེས་བྱ་བ་ནི་བྱ་རྒྱ་དེའོ།	H	lemma
+S6632	A	L7105	དེ་ཅིའི་ཕྱིར་ཞེ་ན། ཟས་ཟོས་ཟིན་ནས་	H	question and quote
+S6633	A	L7105	དེ་དྲོ་ཀར་དགབ་བོ་ཞེས་བྱ་བ་ལ།	H	lemma
+S6718	A	L7145	དགེ་འདུན་མ་ཡིན་པས་རྐང་པ་དཀྲིས་པའི་	H	direct quote
+S6752	A	L7163	དབུས་ཟེགས་ན་མཐའ་གཉིས་དབུས་སུ་བྱའོ།	H	direct quote
+S6753	A	L7163	དེར་འོས་པ་ཁ་བསྒྱུར་རོ། །	H	direct quote
+S6801	A	L7199	ཡ་ཐོག་དཀྲི་བས་སོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S6818	A	L7207	ཤིང་ཀུན་གྱིས་ཀྱང་ངོ་ཞེས་བྱ་བ་ལ་	H	lemma
+S6853	A	L7229	གལ་ཏེ་རུང་པར་བྱེད་པ་ཡོད་ན་	H	direct quote
+S6874	A	L7239	ཟས་ཀྱི་ཆེད་དུ་གཞན་དག་གོ། །	H	direct quote
+S6885	A	L7251	མཚན་མ་བྱ་བ་ལ་ནི་ཉེས་པ་མེད་དོ་ཞེས་	H	lemma
+S6890	P	-	-	M	not taken up; closes PREV's section before ད་ནི on L7255
+S6896	A	L7261	སྦྱར་བར་བྱའོ་ཞེས་བྱ་བ་ནི་	H	lemma
+S6908	A	L7269	ཚངས་པ་མཚུངས་པར་སྤྱོད་པ་ལ་དབེན་པའི་	H	direct quote
+S7016	P	-	-	H	root end title; commentary does not take it up
+S7017	P	-	-	M	root colophon, not commented; NEXT S7021 is a false match
+S7018	P	-	-	M	root colophon, as above
+S7019	P	-	-	M	root colophon, as above
+S7020	P	-	-	M	root colophon, as above
+S7022	P	-	-	M	root colophon; PREV S7021 is a false match
+S7023	P	-	-	M	root colophon, as above
+S7024	P	-	-	M	root colophon, as above
+S7025	P	-	-	M	root colophon, as above
+S7026	P	-	-	M	root colophon, as above
+S7027	P	-	-	M	root colophon, as above
+S7028	P	-	-	M	root colophon, as above
+S7029	P	-	-	M	root colophon, as above
+S7030	P	-	-	M	root colophon, as above

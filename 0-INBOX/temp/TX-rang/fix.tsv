@@ -1,0 +1,45 @@
+S5414	L5817	མཆུ་གཉིས་མི་རྣོ་བ་བཟང་ངོ་ཞེས
+S5933	P	-
+S7021	P	-
+S1448	L1623	བསྙེན་བཀུར་བསྔགས་པའོ།། །།
+S2180	L2522	མདོ་སྡེ་ལས་ནི་ཉེས་བྱས་
+S2181	L2522	ཁྱད་དུ་གསོད་པའོ།། །།
+S2235	L2596	འདིར་གཞུང་ནི་དེ་ལ་ཉམས་སུ་
+S2868	L3167	གང་ལ་འདུ་ཤེས་གཙོ་ཆེར་བྱེད
+S2869	L3167	ཅི་ཞིག་ལ་ཞུགས་པའམ་
+S3497	L3849	སྟེང་དུ་བཟུང་བར་མི་བྱའོ་ཞེས་
+S3498	P	-
+S3499	P	-
+S3500	P	-
+S3501	P	-
+S3502	P	-
+S3734	L4069	གང་ལ་འཁོར་ཉེ་བར་འཇོག་པའི་
+S3735	L4071	འཇུག་པ་གང་ལ་
+S3736	L4071	འཁོར་ཉེ་བར་འཇོག་པའི་ལྟུང་བྱེད་དོ།
+S3737	L4071	གང་ལ་འཁོར་མང་པོ་
+S3968	L4445	ཞིང་མ་ཡིན་པ་ཉིད་ལས་ནི་ཉམས་སོ་ཞེས་
+S3969	L4447	དེ་ལ་ཉེས་པ་བཅས་པ་མ་ཡིན་ནོ་
+S4409	L4983	ལ་ལར་ལྷུང་བཟེད་དང་ཆོས་གོས་གཞག་པར་བྱའོ
+S4410	L4983	ལ་ལར་མཚན་མོ་ཉལ་བ་དང་།
+S0371	L479	སྙིང་པོ་གང་དུ་བྱས་པ། དེ་དང་ལྡན་པར་ཤེས་ཤེ་ན།	M	take-up starts here; now falls after དབུས་ན་ཡོད་པ is already quoted
+S0443	L520	སྤྱོད་པ་ཉིད་ཡིན་ན་འདུས་བྱས་པ་ལ་སོ་སོར	L	discussion of this sutra starts two sentences before the full quotation
+S0542	L588	གནས་པས་སྒྲུབ་པའི་དབང་དུ་བྱས་ཏེ་དེ་ནས་ཀྱི	H	opening words of the sutra are glossed at the end of L588, before L590
+S1276	L1495	བརྩམས་པ་ཙམ་ན་སྦྱོར་བ་ཉིད་མ་ཡིན་པ་མ་ཡིན	H	sutra quoted at end of L1495 (followed by མདོ་འདི་ནི); L1497 match is another phrase
+S1277	L1497	སྦྱོར་བ་མེད་པར་ཕྱུང་བ་ལ་རོ་མྱོང་བར	H	full quotation with ཞེས་བྱ་བ; present match is the closing paraphrase
+S1516	L1755	རྙིང་པ་མ་འཆོས་པ་ལ་སོགས་པ་ཡང་ངོ	H	sutra taken up by this ཞེས་བྱ་བའི་སྒྲས sentence; present match is the later summary
+S2476	L2793	དེའི་ཕྱིར་བཟའ་བ་ལའོ་ཞེས་བྱ་བ་སྨོས་ཏེ	H	now at line start on བཟའ་བར་བྱ་བ་མ་ཡིན་ཏེ (explanation of S2475 topic); the quotation is བཟའ་བ་ལའོ་ཞེས་བྱ་བ later in the line
+S2683	L3023	བྱིན་ལེན་མ་བསྟབས་པ་དང་རུང་བར་མ་བྱས་པ	H	now inserted before དཔེར་ན་པ་ན་ས་..., an example belonging to S2682; the quotation of S2683 starts one sentence later
+S3055	L3421	དེའི་ཕྱིར་དད་པ་ཅན་གྱིས་ཏེ	M	sutra is taken up in two parts (དད་པ་ཅན་ / དགེ་ཚུལ་གྱིས་སོ); now placed only at the second part
+S3163	L3503	དེའི་ཕྱིར་དགེ་སློང་ལ་སོར་མོ་འམ	M	now cuts the quotation in two at the inner shad before མཐེ་བོ; it starts at དགེ་སློང་ལ
+S3602	L3923	གཞན་སྨད་འཚོང་མ་ཉིད་བྱེད་དུ་འཇུག་པ་ལ་ཡང་ངོ་	H	this ཞེས་བྱ་བ is the quotation of the sutra; current place is the later gloss བདག་ཉིད་ལ་བུད་མེད་...
+S4052	L4673	མི་འཐོམ་པར་བྱ་བའི་ཕྱིར་ཕྲེང་ཐག་དེ་དག	H	current match cuts after the internal shad inside the lemma; lemma starts at this sentence
+S4230	L4837	བརྩོན་འགྲུས་གློད་པར་མི་བྱའོ། ། ^4-104	M	current match is inside the Ksudraka quotation explaining the previous sutra; the sutra itself is the closing sentence of the line
+S4605	L5143	དེའི་ཕྱིར་གནས་པར་ཁས་མ་བླངས་པ་དང་།	M	current match starts mid-enumeration after internal shads; lemma starts here
+S4717	L5283	གཏན་པ་བཏིང་བ་སྣམ་སྦྱར་མེད་པར་གྲོང་དུ་	H	matched on the tail of L5281; the lemma is at the start of L5283
+S5424	L5821	སྟག་གི་གོད་མའི་ཤ་མི་བཟའོ་ཞེས་བྱ་བ་ནི	H	current match is the closing quotation of the explanation; lemma is earlier in the line
+S6028	L6535	དགེ་སློང་ལ་སོགས་པ་ལྔ་པོ་དག་ལ་བརྙས་ཐབས་	H	match starts in the previous sentence (end of S6027 lemma)
+S6034	L6543	དེའི་རྣམ་པར་གཞག་པས་སོ་ཞེས་བྱ་བ་སྨོས་ཏེ	H	current match is in the gloss; lemma is here
+S6146	L6655	དེའི་གཙུག་ལག་ཁང་ཐ་མར་འོས་པ་ཉིད་ཡིན་ནོ	H	matched on the tail of L6653; lemma is at the start of L6655
+S6288	L6821	རྒྱུ་དང་པོ་ལས་བྱུང་བ་ནི་རྒྱུ་དག་ཅིག་ཏུ་	M	current match is in the gloss after the shad following the lemma
+S7016	L7321	འདུལ་བ་མདོའི་འགྲེལ་པ་རང་གི
+S0910	N	-

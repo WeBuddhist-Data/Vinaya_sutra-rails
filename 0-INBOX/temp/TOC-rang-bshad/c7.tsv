@@ -1,0 +1,30 @@
+L5525	END	3	ཞར་ལ་བྱུང་བའི་སྐབ	ཞར་ལ་བྱུང་བའི་སྐབ་སོང་ཟིན་ཏོ	text reads skab, probably for skabs
+L5529	END	3	གློ་བུར་དུ་འོངས་པའི་སྐབས	གློ་བུར་དུ་འོངས་པའི་སྐབས་སོང་ཟིན་ཏོ	closes the section on newly arrived monks
+L5663	END	2	གོས་ཀྱི་གཞི་ཕྲན་ཚེགས་ལ་སོགས་པའི་ཞུ་བ་བཅས་པའི་སྐབས	གོས་ཀྱི་གཞི་ཕྲན་ཚེགས་ལ་སོགས་པའི་ཞུ་བ་བཅས་པའི་སྐབས་སོ	closes the minor-matters part of the robe chapter
+L5663	END	1	གོས་ཀྱི་གཞི	གོས་ཀྱི་གཞི་རྫོགས་སོ	chapter end
+L5713	END	1	ཀོ་ལྤགས་ཀྱི་གཞི	ཀོ་ལྤགས་ཀྱི་གཞི་རྫོགས་སོ	chapter end
+L5715	LIST	2	སྨན	སྨན་བསྟེན་པར་བྱའོ། །དེ་ནི་རྣམ་པ་བཞིའོ	count 4 (dus su rung ba, thun tshod, zhag bdun pa, 'tsho ba'i bar); first member not taken up separately
+L5727	ITEM	3	ཐུན་ཚོད་དུ་རུང་བ	དེའི་ཕྱིར་ཐུན་ཚོད་དུ་རུང་བའི་ནི་བཏུང་བ་དག་གོ	member 2
+L5741	ITEM	3	ཞག་བདུན་པ	སྦྲང་རྩི་དང་བུ་རམ་གྱི་སྦུ་བ་དག་ནི་ཞག་བདུན་པའོ	member 3
+L5753	ITEM	3	འཚོ་བའི་བར་དུ་བཅང་བ	ད་ནི་བཞི་པ་བཤད་པར་བྱ་སྟེ། དེའི་ཕྱིར་འཚོ་བའི་བར་དུ་བཅང་བ་ནི	member 4
+L5883	END	2	གཞིར་གཏོགས་པའི་སྨན་གྱི་གཞི	གཞིར་གཏོགས་པའི་སྨན་གྱི་གཞིའོ	closes the medicine chapter proper
+L5983	START	3	རྒྱུ་མཐུན་པ	འདི་མན་ཆད་ནི་རྒྱུ་མཐུན་པ་དག་གང་ཡིན་པ་དེ་དག་བརྗོད་པར་བྱ་སྟེ	doubtful: announces related matters (spitting etc.)
+L6017	END	2	སྨན་གྱི་གཞི་ཕྲན་ཚེགས་ལ་སོགས་པའི་སྐབས	སྨན་གྱི་གཞི་ཕྲན་ཚེགས་ལ་སོགས་པའི་སྐབས་སོ	closes the minor-matters part
+L6017	END	1	སྨན་གྱི་གཞི	སྨན་གྱི་གཞི་རྫོགས་སོ	chapter end
+L6025	START	3	ཆོ་ག་ལས་འདས་ན་ལས་མི་འཆགས	ད་ནི་ཆོ་ག་ལས་འདས་ན་ལས་མི་འཆགས་སོ་ཞེས་སྨྲས་པ་གང་ཡིན་པ་འདི་བརྗོད་པར་བྱ་སྟེ	doubtful: takes up an earlier sutra statement
+L6137	END	2	ལས་ཀྱི་གཞིར་གཏོགས་པ	ལས་ཀྱི་གཞིར་གཏོགས་པའོ	closes the act chapter proper
+L6155	LIST	3	ལས	གསུམ་གང་ཞེ་ན། གསོལ་བའི་ལས་དང་། གསོལ་བ་དང་གཉིས་ཀྱི་ལས་དང་། གསོལ་བ་དང་བཞིའི་ལས	doubtful: count 3 (101 acts = 24, 47, 30); governs the summary verses and their explanation
+L6207	START	3	བསྡུ་བའི་ཚིགས་སུ་བཅད་པ	ད་ནི་བསྡུ་བའི་ཚིགས་སུ་བཅད་པ་དེ་དག་བཤད་པར་བྱ་སྟེ	explanation of the summary verses
+L6221	ITEM	4	ལས་ཉི་ཤུ་རྩ་བཞི་པོ	ཞེས་བྱ་བ་ནི་ལས་ཉི་ཤུ་རྩ་བཞི་པོ་གསུངས་པ་རྣམས་ལའོ	member 1 (motion only), named at its end
+L6235	ITEM	4	གསོལ་དང་གཉིས་ཀྱི་ལས	གསོལ་དང་གཉིས་ཀྱི་ལས་ཡིན་ནོ	member 2 (47 acts), named at its end
+L6245	ITEM	4	གསོལ་དང་བཞི་ཡི་ལས	གསོལ་དང་བཞི་ཡི་ལས་ཡིན་ནོ	member 3 (30 acts), named at its end
+L6305	END	2	ལས་སྤྱིར་བསྟན་པ	ལས་སྤྱིར་བསྟན་པའོ	closes the general teaching on acts
+L6371	END	2	ལས་ཀྱི་གཞི་ཞུ་བ་ལ་སོགས་པའི་སྐབས	ལས་ཀྱི་གཞི་ཞུ་བ་ལ་སོགས་པའི་སྐབས་སོ	closes the questions part
+L6371	END	1	ལས་ཀྱི་གཞི	ལས་ཀྱི་གཞི་རྫོགས་སོ	chapter end
+L6375	LIST	3	ནན་ཏུར་གྱི་ལས	ནན་ཏུར་གྱི་ལས་བསྡིགས་པ་ལ་སོགས་པ་བདུན་པོ་དག་བྱའོ	doubtful: count 7 (only the first named here)
+L6399	START	3	རྒྱུ་གང་ལ་ནན་ཏུར་གྱི་ལས་གང་དག་བྱ་བ་དེ་དག་གི་བྱེ་བྲག	ད་ནི་རྒྱུ་གང་ལ་ནན་ཏུར་གྱི་ལས་གང་དག་བྱ་བ་དེ་དག་གི་བྱེ་བྲག་བསྟན་པར་བྱ་སྟེ	follows the common causes of the disciplinary acts
+L6399	ITEM	4	བསྡིགས་པ	འཐབ་ཀྲོལ་བྱེད་པ་ལ་ལས་ཀྱིས་བསྡིགས་པར་བྱའོ	disciplinary act 1
+L6399	ITEM	4	སྨད་པ	ལྟུང་བ་ཕྱིར་མི་འཆོས་པར་རྒྱུན་དུ་བྱེད་པ་ལ་ནི་སྨད་པའོ	disciplinary act 2
+L6401	ITEM	4	བསྐྲད་པ	ཁྱིམ་སུན་འབྱིན་པ་ལ་ནི་བསྐྲད་པའོ	disciplinary act 3
+L6403	ITEM	4	ཕྱིར་འགྱེད་པ	ཁྱིམ་པ་ལ་བརྙས་ཐབས་བྱེད་པ་ལ་ནི་ཕྱིར་འགྱེད་པའོ	disciplinary act 4
+L6407	ITEM	4	གནས་ནས་དབྱུང་བ	སྡིག་པ་ཅན་གྱི་ལྟ་བ་མི་གཏོང་བ་ལ་ནི་གནས་ནས་དབྱུང་བར་བྱའོ	disciplinary acts 5 to 7 (three grounds of expulsion)
