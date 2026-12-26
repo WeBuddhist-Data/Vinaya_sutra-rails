@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
+                "file": "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འདུལ་བ་མདོ་རྩ་བ།"
+              "title": "འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ།"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 259.751407623291
+    "width": 342.33566665649414
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -203,10 +203,11 @@
   },
   "active": "1107c825c861d2f5",
   "lastOpenFiles": [
-    "0-INBOX/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།-transcluded.md",
-    "0-INBOX/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ། TOC Tree.md",
+    "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་འགྲེལ་པ་མངོན་པར་བརྗོད་པ་རང་གི་རྣམ་པར་བཤད་པ།.md",
     "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།.md",
     "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
+    "0-INBOX/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།-transcluded.md",
+    "0-INBOX/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ། TOC Tree.md",
     "0-INBOX/འདུལ་བ་མདོ་རྩ་བ། སྔོན་གྱི་དུམ་བུ།.md",
     "0-INBOX/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།-transcluded.md",
     "4-SYSTEM/scripts/linter-commentary/output/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.lint.json",
@@ -237,7 +238,6 @@
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_124.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_122.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_121.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_120.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_119.md"
+    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_120.md"
   ]
 }
