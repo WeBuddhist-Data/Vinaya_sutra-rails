@@ -11,17 +11,10 @@
             "id": "9968ad911415c52e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།"
+              "title": "New tab"
             }
           }
         ]
@@ -83,7 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 302.4480323791504
+    "width": 438.96484756469727
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,7 +154,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,8 +202,12 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "9968ad911415c52e",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ།.md",
+    "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ།.md",
+    "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།.md",
+    "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
     "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.md",
     "0-INBOX/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ། TOC Tree.md",
     "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
@@ -220,10 +216,7 @@
     "Untitled 1.base",
     "Untitled.base",
     "1-SOURCES/Text/2X9oEyPe",
-    "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
-    "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ།.md",
     "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་འགྲེལ་པ་མངོན་པར་བརྗོད་པ་རང་གི་རྣམ་པར་བཤད་པ།.md",
-    "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།.md",
     "0-INBOX/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།-transcluded.md",
     "0-INBOX/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ། TOC Tree.md",
     "0-INBOX/འདུལ་བ་མདོ་རྩ་བ། སྔོན་གྱི་དུམ་བུ།.md",
@@ -246,7 +239,6 @@
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_130.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_129.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_127.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_126.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_125.md"
+    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_126.md"
   ]
 }
