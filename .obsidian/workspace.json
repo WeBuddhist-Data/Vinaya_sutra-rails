@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.md",
+                "file": "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།"
+              "title": "བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.md",
+                "file": "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,6 +212,8 @@
   },
   "active": "9968ad911415c52e",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.md",
+    "0-INBOX/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ། TOC Tree.md",
     "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
     "1-SOURCES/Text/jQVT19Rq",
     "Untitled 2.base",
@@ -245,7 +247,6 @@
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_129.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_127.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_126.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_125.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_124.md"
+    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_125.md"
   ]
 }
