@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.md",
+                "file": "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།"
+              "title": "འདུལ་བ་མདོ་རྩ་བ།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.md",
+                "file": "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,14 +210,23 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "9968ad911415c52e",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/Toc/འདུལ་བའི་མདོའི་འགྲེལ་པ་མངོན་པར་བརྗོད་པ་རང་གི་རྣམ་པར་བཤད་པ། TOC notes.md",
+    "0-INBOX/Toc/འདུལ་བའི་མདོའི་འགྲེལ་པ་མངོན་པར་བརྗོད་པ་རང་གི་རྣམ་པར་བཤད་པ། TOC Tree.md",
+    "0-INBOX/Toc/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ། TOC notes.md",
+    "0-INBOX/Toc/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ། TOC Tree.md",
+    "0-INBOX/Toc/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ། TOC notes.md",
+    "0-INBOX/Toc/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ། TOC Tree.md",
+    "0-INBOX/Toc/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན། TOC notes.md",
+    "0-INBOX/Toc/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན། TOC Tree.md",
+    "0-INBOX/Toc",
+    "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.md",
     "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་འགྲེལ་པ་མངོན་པར་བརྗོད་པ་རང་གི་རྣམ་པར་བཤད་པ།.md",
     "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
     "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ།.md",
     "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།.md",
     "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ།.md",
-    "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།.md",
     "0-INBOX/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ།/འདུལ་བའི་མདོའི་རྒྱ་ཆེར་འགྲེལ་པ། TOC Tree.md",
     "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
     "1-SOURCES/Text/jQVT19Rq",
@@ -233,20 +242,11 @@
     "4-SYSTEM/scripts/linter-commentary/output/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ།.lint.json",
     "4-SYSTEM/scripts/linter-commentary/output/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།.lint.json",
     "4-SYSTEM/scripts/linter-commentary/output/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.lint.json",
-    "4-SYSTEM/scripts/linter-commentary/validate.py",
     "4-SYSTEM/scripts/linter-commentary/UPSTREAM.md",
     "4-SYSTEM/scripts/linter-commentary/README.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_137.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_136.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_135.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_128.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_134.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_133.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_132.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_131.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_130.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_129.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_127.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_126.md"
+    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_128.md"
   ]
 }
