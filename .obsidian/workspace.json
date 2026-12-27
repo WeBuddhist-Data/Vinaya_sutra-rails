@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 412.56039810180664,
-    "collapsed": true
+    "width": 412.56039810180664
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -211,7 +210,7 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "9968ad911415c52e",
+  "active": "15014ceefa497d3c",
   "lastOpenFiles": [
     "0-INBOX/Toc/འདུལ་བའི་མདོའི་འགྲེལ་པ་མངོན་པར་བརྗོད་པ་རང་གི་རྣམ་པར་བཤད་པ། TOC notes.md",
     "0-INBOX/Toc/འདུལ་བའི་མདོའི་འགྲེལ་པ་མངོན་པར་བརྗོད་པ་རང་གི་རྣམ་པར་བཤད་པ། TOC Tree.md",
