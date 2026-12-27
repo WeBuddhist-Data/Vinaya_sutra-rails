@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "f82ff103f0163c6a",
+        "id": "cb32cf2637a0b4d8",
         "type": "tabs",
         "children": [
           {
-            "id": "1107c825c861d2f5",
+            "id": "9968ad911415c52e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
+                "file": "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།"
+              "title": "འདུལ་བ་མདོ་རྩ་བ།"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 342.33566665649414
+    "width": 516.4929847717285
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -179,14 +179,23 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "33ba6b8966751ed2",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,12 +210,18 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "1107c825c861d2f5",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "1-SOURCES/Text/jQVT19Rq",
+    "Untitled 2.base",
+    "Untitled 1.base",
+    "Untitled.base",
+    "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
+    "1-SOURCES/Text/2X9oEyPe",
+    "1-SOURCES/Commentaries/བསྟན་བཅོས་འདུལ་བ་མདོ་རྩ་བའི་སྤྱི་དོན་ཊཱིཀ་ཆེན་རིན་ཆེན་ཕྲེང་བའི་དགོངས་རྒྱན།.md",
     "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྨད་ཆ།.md",
     "1-SOURCES/Commentaries/འདུལ་བའི་མདོའི་འགྲེལ་པ་མངོན་པར་བརྗོད་པ་རང་གི་རྣམ་པར་བཤད་པ།.md",
     "1-SOURCES/Commentaries/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།.md",
-    "1-SOURCES/Text/འདུལ་བ་མདོ་རྩ་བ།.md",
     "0-INBOX/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།-transcluded.md",
     "0-INBOX/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ།/འདུལ་བ་མཐའ་དག་གི་སྙིང་པོའི་དོན་ལེགས་པར་བཤད་པ་རིན་པོ་ཆེའི་ཕྲེང་བ། སྟོད་ཆ། TOC Tree.md",
     "0-INBOX/འདུལ་བ་མདོ་རྩ་བ། སྔོན་གྱི་དུམ་བུ།.md",
@@ -219,10 +234,6 @@
     "4-SYSTEM/scripts/linter-commentary/UPSTREAM.md",
     "4-SYSTEM/scripts/linter-commentary/requirements.txt",
     "4-SYSTEM/scripts/linter-commentary/README.md",
-    "4-SYSTEM/scripts/linter-commentary/output",
-    "4-SYSTEM/scripts/linter-commentary/lookup.py",
-    "4-SYSTEM/scripts/linter-commentary/lint_text_input.py",
-    "4-SYSTEM/scripts/linter-commentary/languages.py",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_137.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_136.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_135.md",
@@ -236,8 +247,6 @@
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_127.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_126.md",
     "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_125.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_124.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_122.md",
-    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_121.md"
+    "0-INBOX/temp/TOC-dgongs-rgyan/enumerations/chunk_124.md"
   ]
 }
